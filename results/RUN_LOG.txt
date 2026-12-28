@@ -1,0 +1,39 @@
+Weather: NASA POWER: POWER_Point_Hourly_20200101_20241231_008d65S_115d22E_LST.csv | 43848 hours | 2020-2024
+Annual irradiation per calendar year: 1941-2101 kWh/m2/yr, mean 2014
+A. scenarios -> A_scenarios.csv
+B. forward sizing C1/S1: N_max = 1090 (unmet 0.9174%).  Closed-form pump limit: floor(Q2*1h*3/q) = 1080 polybags
+C. reverse sizing N=96: lowest feasible = {'N': 96, 'PV_Wp': 20, 'Bat_Ah': 2, 'RBD': 4.0, 'Vr_max_L': 128.0, 'unmet_pct': 0.4743659916074161, 'feasible': True}
+C. reverse sizing N=288: lowest feasible = {'N': 288, 'PV_Wp': 20, 'Bat_Ah': 2, 'RBD': 4.0, 'Vr_max_L': 384.0, 'unmet_pct': 0.5189645036388383, 'feasible': True}
+C. reverse sizing N=500: lowest feasible = {'N': 500, 'PV_Wp': 20, 'Bat_Ah': 2, 'RBD': 4.0, 'Vr_max_L': 666.7, 'unmet_pct': 0.7743704125053138, 'feasible': True}
+D. nominal autonomy -> D_nominal_autonomy.csv
+E. critical window -> E_critical_window.csv
+F. heatmaps -> F_heat_*.png
+G. gravity tank without battery (Figure 6) -> G_gravity_PV_vs_tank.csv / .png
+H. initial conditions (half vs full start) -> H_initial_conditions.csv; results differ for: C2-S8, C3-S8, C4-S8, B(C2-hw)-gravity-S8
+
+Parameters (defaults):
+  P_stc = 100.0
+  pv_derate = 0.85
+  gamma = -0.004
+  noct = 45.0
+  C_bat_Ah = 10.0
+  V_bat = 12.0
+  DoD = 0.8
+  eta_c = 0.95
+  eta_d = 0.95
+  c_rate = 1.0
+  SOC0 = 0.5
+  P1 = 10.0
+  Q1 = 192.0
+  P2 = 22.0
+  Q2 = 108.0
+  RBD = 2.0
+  f_min = 0.1
+  Vr0_frac = 0.5
+  N = 96
+  q_polybag = 0.3
+  events = (7, 12, 17)
+  fail_threshold_L = 0.01
+  window = (0, 24)
+  arch = dual
+  gravity_fill_from_battery = False

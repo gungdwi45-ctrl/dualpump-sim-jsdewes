@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below, together with the related paper."
+title: "dualpump-sim-jsdewes: hourly simulation of reservoir-based off-grid solar irrigation"
+version: 1.0.0
+date-released: "2026-12-26"
+type: software
+authors:
+  - given-names: "I Gusti Ngurah Agung Dwijaya"
+    family-names: "Saputra"
+    affiliation: "Politeknik Negeri Bali"
+  - given-names: "Ida Bagus Ketut"
+    family-names: "Sugirianta"
+    affiliation: "Politeknik Negeri Bali"
+  - given-names: "I Nyoman Kusuma"
+    family-names: "Wardana"
+    affiliation: "Politeknik Negeri Bali"
+  - given-names: "Ida Bagus Irawan"
+    family-names: "Purnama"
+    affiliation: "Politeknik Negeri Bali"
+  - given-names: "Nicola"
+    family-names: "Schulz"
+    affiliation: "FHNW University of Applied Sciences and Arts Northwestern Switzerland"
+keywords:
+  - solar water pumping
+  - off-grid photovoltaic irrigation
+  - hydraulic storage
+  - gravity-fed drip irrigation
+  - intermittent water access

@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below, together with the related paper."
 title: "dualpump-sim-jsdewes: hourly simulation of reservoir-based off-grid solar irrigation"
-version: 1.0.0
-date-released: "2026-12-26"
+version: 1.0.1
+date-released: "2026-12-28"
 type: software
 authors:
   - given-names: "I Gusti Ngurah Agung Dwijaya"
